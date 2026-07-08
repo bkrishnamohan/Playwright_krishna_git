@@ -1,0 +1,37 @@
+- generic [ref=e3]:
+  - link "www.amazon.in" [ref=e6] [cursor=pointer]:
+    - /url: /ref=ap_frn_logo
+    - text: .in
+  - generic [ref=e12]:
+    - heading "Sign in" [level=1] [ref=e13]
+    - generic [ref=e14]:
+      - text: krishna.bmohan@gmail.com
+      - link "Change" [ref=e15] [cursor=pointer]:
+        - /url: https://www.amazon.in/ap/signin?crossDomainRPIDCount=NONE&openid.pape.max_auth_age=0&signInWithMShopWorkflowParameters=63bf58c9-802d-4551-b9df-f070435feb44&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&signInRedirectToFPPThreshold=5&pageId=inflex&useSHuMAWorkflow=false&webAuthnChallengeIdForButton=HrLBloGALVUNACrIfzRwhQl6vHiLgoSY%3AEU&webAuthnGetParametersForButton=eyJycElkIjoiYW1hem9uLmluIiwiY2hhbGxlbmdlIjoiSHJMQmxvR0FMVlVOQUNySWZ6UndoUWw2dkhpTGdvU1kiLCJ0aW1lb3V0Ijo5MDAwMDAsImFsbG93Q3JlZGVudGlhbHMiOlt7ImlkIjoicHBfNnFCNUd5OUZqX19XMGVNcHdKZyIsInR5cGUiOiJwdWJsaWMta2V5IiwidHJhbnNwb3J0cyI6WyJpbnRlcm5hbCIsImh5YnJpZCJdfV0sIm1lZGlhdGlvbiI6InJlcXVpcmVkIiwidXNlclZlcmlmaWNhdGlvbiI6InByZWZlcnJlZCJ9&openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&prevRID=1VYFBSN5R87A0RXY9EM9&openid.assoc_handle=inflex&openid.mode=checkid_setup&prepopulatedLoginId=eyJjaXBoZXIiOiJTQVUvc3E2Q0tkR2Q2RUdvTzRlQkt5ekU0TVpWOHFOMTJsSGdMWUs1c1hJPSIsIklWIjoiQWJ6dU1jSTJCUjhHMXA1UWlLeWZKUT09IiwidmVyc2lvbiI6M30%3D&failedSignInCount=0&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&ref_=ap_pwd_change
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e21]: Password
+          - link "Forgot password?" [ref=e23] [cursor=pointer]:
+            - /url: https://www.amazon.in/ap/forgotpassword?crossDomainRPIDCount=NONE&openid.pape.max_auth_age=0&signInWithMShopWorkflowParameters=63bf58c9-802d-4551-b9df-f070435feb44&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&signInRedirectToFPPThreshold=5&prepopulatedCustomerId=eyJjaXBoZXIiOiJtbXgya1dBMjVkN3pGNDFySnRWSnR3PT0iLCJJViI6InpkanhBbTdJbXJSR1lFTlowRjU4L1E9PSIsInZlcnNpb24iOjN9&pageId=inflex&useSHuMAWorkflow=false&webAuthnChallengeIdForButton=HrLBloGALVUNACrIfzRwhQl6vHiLgoSY%3AEU&webAuthnGetParametersForButton=eyJycElkIjoiYW1hem9uLmluIiwiY2hhbGxlbmdlIjoiSHJMQmxvR0FMVlVOQUNySWZ6UndoUWw2dkhpTGdvU1kiLCJ0aW1lb3V0Ijo5MDAwMDAsImFsbG93Q3JlZGVudGlhbHMiOlt7ImlkIjoicHBfNnFCNUd5OUZqX19XMGVNcHdKZyIsInR5cGUiOiJwdWJsaWMta2V5IiwidHJhbnNwb3J0cyI6WyJpbnRlcm5hbCIsImh5YnJpZCJdfV0sIm1lZGlhdGlvbiI6InJlcXVpcmVkIiwidXNlclZlcmlmaWNhdGlvbiI6InByZWZlcnJlZCJ9&openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&prevRID=1VYFBSN5R87A0RXY9EM9&openid.assoc_handle=inflex&openid.mode=checkid_setup&prepopulatedLoginId=eyJjaXBoZXIiOiI4UkVTTmYwcXVORnBWWG15MFF6YUY3VXk5aFdaUTJLUm52ckkwbW5TWno0PSIsIklWIjoiS1ZDYU1VU3NjZEh5U1lPdWZaS1dJZz09IiwidmVyc2lvbiI6M30%3D&failedSignInCount=0&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+        - textbox "Password" [active] [ref=e24]
+      - generic [ref=e27] [cursor=pointer]:
+        - button "Sign in" [ref=e28]
+        - generic [ref=e29]: Sign in
+    - heading "or" [level=5] [ref=e32]
+    - button "Sign in with a passkey" [disabled] [ref=e38]
+    - generic [ref=e42] [cursor=pointer]:
+      - button "Sign in with Amazon shopping app" [ref=e43]
+      - generic [ref=e44]: Sign in with Amazon shopping app
+  - generic [ref=e45]:
+    - list [ref=e49]:
+      - listitem [ref=e50]:
+        - link "Conditions of Use" [ref=e51] [cursor=pointer]:
+          - /url: /gp/help/customer/display.html/ref=ap_desktop_footer_cou?ie=UTF8&nodeId=200545940
+      - listitem [ref=e52]:
+        - link "Privacy Notice" [ref=e53] [cursor=pointer]:
+          - /url: /gp/help/customer/display.html/ref=ap_desktop_footer_privacy_notice?ie=UTF8&nodeId=200534380
+      - listitem [ref=e54]:
+        - link "Help" [ref=e55] [cursor=pointer]:
+          - /url: /help
+    - generic [ref=e56]: © 1996-2026, Amazon.com, Inc. or its affiliates
